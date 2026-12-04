@@ -25,7 +25,7 @@ export const it: LegalDocs = {
       {
         title: 'Il sito web di Slate',
         blocks: [
-          'Il sito web usa lo stesso planner nel tuo browser. Non ha account né accesso. I tuoi blocchi, turni, rotazioni e impostazioni sono salvati nella memoria locale del browser e non vengono inviati ai nostri server. Le uniche cose che il sito invia ai nostri server sono i promemoria che attivi, come descritto sotto.',
+          'Il sito web usa lo stesso planner nel tuo browser. Non ha account né accesso. I tuoi blocchi, turni, rotazioni e impostazioni sono salvati nella memoria locale del browser e non vengono inviati ai nostri server. Il sito non invia i dati del tuo planner ai nostri server.',
         ],
       },
       {
@@ -37,11 +37,8 @@ export const it: LegalDocs = {
       {
         title: '2. Dati trattati',
         blocks: [
-          'Per i promemoria del sito web trattiamo le seguenti categorie di dati personali:',
           [
-            '**Dati dei promemoria**: una chiave casuale del dispositivo, conservata solo nel browser. Conserviamo solo un hash crittografico della chiave, mai la chiave. Con essa, gli elementi di promemoria che il browser ci invia: titoli e orari di inizio dei tuoi blocchi e turni delle prossime due settimane, l’anticipo scelto e le impostazioni di notifica. Il titolo fa parte della notifica mostrata sul dispositivo.',
-            '**Iscrizione push**: l’indirizzo che il browser fornisce per le notifiche push (endpoint e chiavi di cifratura), insieme alla lingua dell’app.',
-            '**Dati tecnici**: indirizzo IP e dati tecnici delle richieste, raccolti dai nostri fornitori di infrastruttura (Vercel, Supabase) per la sicurezza e il funzionamento del servizio.',
+            '**Dati tecnici**: indirizzo IP e dati tecnici delle richieste, raccolti dai nostri fornitori di infrastruttura (Vercel) per la sicurezza e il funzionamento del servizio.',
             '**Memorizzazione**: il sito conserva le impostazioni e i dati del planner nella memoria locale del browser. Non imposta cookie di tracciamento, analisi o marketing.',
           ],
           'Per l’app non raccogliamo dati personali. I dati che inserisci nell’app sono descritti sopra e restano sul tuo dispositivo.',
@@ -51,9 +48,7 @@ export const it: LegalDocs = {
         title: '3. Finalità e basi giuridiche del trattamento',
         blocks: [
           [
-            '**Fornitura dei promemoria** che attivi: art. 6(1)(b) GDPR, esecuzione di un contratto.',
             '**Sicurezza e prevenzione di abusi e frodi**: art. 6(1)(f) GDPR, legittimo interesse del titolare.',
-            '**Attivazione e disattivazione dei promemoria**: art. 6(1)(a) GDPR, il tuo consenso, che puoi revocare in qualsiasi momento.',
             '**Calendario del telefono e notifiche nell’app**: art. 6(1)(a) GDPR, il tuo consenso, espresso quando concedi il permesso o attivi la funzione. Puoi revocarlo in qualsiasi momento dall’app o dalle impostazioni del telefono.',
             '**Controllo degli aggiornamenti e avviso di nuova versione** (Android): art. 6(1)(f) GDPR, legittimo interesse a farti installare la versione corrente. Puoi disattivare l’avviso in Impostazioni › Notifiche.',
           ],
@@ -63,11 +58,9 @@ export const it: LegalDocs = {
       {
         title: '4. Destinatari dei dati e fornitori terzi',
         blocks: [
-          'I dati dei promemoria sono trattati da fornitori che agiscono come responsabili del trattamento (art. 28 GDPR), vincolati per contratto a trattarli solo per le finalità indicate sopra:',
+          'I nostri fornitori di hosting e di aggiornamenti agiscono come responsabili del trattamento (art. 28 GDPR), vincolati per contratto a trattare i dati solo per le finalità indicate sopra:',
           [
-            '**Supabase Inc.**: conserva i dati dei promemoria ed esegue le funzioni che inviano le notifiche. I dati sono memorizzati su server situati in Irlanda (UE).',
             '**Vercel Inc.**: hosting del sito web. Società con sede negli Stati Uniti.',
-            '**Servizi push dei browser** (ad esempio Google, Mozilla o Apple): consegnano ogni promemoria al browser; non li controlliamo. Società con sede negli Stati Uniti.',
             '**GitHub, Inc.**: ospita le release di Slate e risponde ai controlli di aggiornamento dell’app. Società con sede negli Stati Uniti.',
           ],
           'Ko-fi è un sito di terze parti. L’app lo apre solo quando tocchi il link.',
@@ -76,13 +69,12 @@ export const it: LegalDocs = {
       {
         title: '5. Trasferimenti di dati al di fuori dell’UE',
         blocks: [
-          'Vercel Inc., Google LLC e GitHub, Inc. hanno sede negli Stati Uniti. I trasferimenti verso questi fornitori si basano su garanzie adeguate ai sensi del Capo V del GDPR, quali le Clausole Contrattuali Standard approvate dalla Commissione europea e/o l’adesione al Data Privacy Framework UE-USA, ove applicabile. Puoi chiedere al titolare maggiori informazioni su tali garanzie.',
+          'Vercel Inc. e GitHub, Inc. hanno sede negli Stati Uniti. I trasferimenti verso questi fornitori si basano su garanzie adeguate ai sensi del Capo V del GDPR, quali le Clausole Contrattuali Standard approvate dalla Commissione europea e/o l’adesione al Data Privacy Framework UE-USA, ove applicabile. Puoi chiedere al titolare maggiori informazioni su tali garanzie.',
         ],
       },
       {
         title: '6. Periodo di conservazione',
         blocks: [
-          'I dati dei promemoria sono conservati così. Gli elementi vengono cancellati quando è passato il loro orario di inizio (al massimo un giorno dopo) e sostituiti a ogni sincronizzazione del browser. La chiave del dispositivo e l’iscrizione push restano finché disattivi i promemoria nelle impostazioni, il che le cancella subito. I registri tecnici sono conservati per un massimo di 12 mesi.',
           'I dati dell’app restano sul tuo dispositivo finché non li cancelli (Impostazioni › Backup › cancella tutti i dati) o non disinstalli l’app. Gli eventi copiati nel calendario del telefono restano lì finché non li elimini da quei servizi.',
         ],
       },
@@ -99,7 +91,7 @@ export const it: LegalDocs = {
             'opporti al trattamento basato sul legittimo interesse (art. 21 GDPR);',
             'revocare in qualsiasi momento il consenso prestato, senza pregiudicare la liceità del trattamento effettuato in precedenza.',
           ],
-          'Per i dati conservati solo sul tuo dispositivo puoi esercitare questi diritti da solo: esportare un backup, correggere o eliminare elementi nell’app, oppure cancellare tutti i dati. Per i dati dei promemoria del sito web, puoi disattivare i promemoria nelle impostazioni, il che li elimina subito dai nostri server. Per qualsiasi altra richiesta, scrivi a **egenesio@proton.me**. Hai anche il diritto di proporre reclamo all’autorità di controllo competente:',
+          'Per i dati conservati solo sul tuo dispositivo puoi esercitare questi diritti da solo: esportare un backup, correggere o eliminare elementi nell’app, oppure cancellare tutti i dati. Per qualsiasi altra richiesta, scrivi a **egenesio@proton.me**. Hai anche il diritto di proporre reclamo all’autorità di controllo competente:',
           'Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma: www.garanteprivacy.it',
         ],
       },
@@ -112,7 +104,7 @@ export const it: LegalDocs = {
       {
         title: '9. Sicurezza dei dati',
         blocks: [
-          'L’app conserva i suoi dati sul tuo dispositivo, dove altre app non possono leggerli. Per i promemoria adottiamo misure tecniche e organizzative adeguate: la chiave del dispositivo è conservata solo nel browser e sui nostri server ne è memorizzato solo un hash; le connessioni sono cifrate (TLS/HTTPS); le tabelle dei promemoria non sono leggibili dal sito web e sono usate solo dalle nostre funzioni dedicate; l’accesso è limitato al personale autorizzato.',
+          'L’app conserva i suoi dati sul tuo dispositivo, dove altre app non possono leggerli. Il sito usa connessioni cifrate (TLS/HTTPS), e l’accesso ai nostri sistemi è limitato al personale autorizzato.',
         ],
       },
       {
@@ -146,7 +138,7 @@ export const it: LegalDocs = {
       {
         title: '2. Nessun account e requisiti',
         blocks: [
-          'Slate non ha account. I tuoi dati sono conservati nel browser o nell’app del dispositivo che usi, e sei responsabile di tenere al sicuro quel dispositivo. Cancellare i dati del sito dal browser, o disinstallare l’app, rimuove i dati conservati su quel dispositivo, e poiché non c’è un account non possiamo recuperarli per te. I promemoria del sito web richiedono un browser che supporti le notifiche push.',
+          'Slate non ha account. I tuoi dati sono conservati nel browser o nell’app del dispositivo che usi, e sei responsabile di tenere al sicuro quel dispositivo. Cancellare i dati del sito dal browser, o disinstallare l’app, rimuove i dati conservati su quel dispositivo, e poiché non c’è un account non possiamo recuperarli per te.',
         ],
       },
       {
@@ -164,7 +156,7 @@ export const it: LegalDocs = {
       {
         title: '4. I tuoi contenuti',
         blocks: [
-          'Conservi la piena titolarità dei contenuti che inserisci in Slate (titoli dei blocchi, orari, categorie, turni). I contenuti restano sul tuo dispositivo. I dati dei promemoria ci arrivano solo come descritto nella nostra [Informativa sulla privacy](/privacy), e solo per fornirti i promemoria che attivi. Non rivendichiamo alcun diritto sui tuoi contenuti e non li condividiamo con terzi se non come indicato nell’Informativa sulla privacy.',
+          'Conservi la piena titolarità dei contenuti che inserisci in Slate (titoli dei blocchi, orari, categorie, turni). I contenuti restano sul tuo dispositivo e non ci vengono inviati. Non rivendichiamo alcun diritto sui tuoi contenuti e non li condividiamo con terzi.',
         ],
       },
       {
@@ -195,7 +187,7 @@ export const it: LegalDocs = {
       {
         title: '9. Sospensione e cessazione',
         blocks: [
-          'Puoi disattivare i promemoria in qualsiasi momento nelle impostazioni, il che elimina i dati dei promemoria conservati per il tuo browser. Cancellare i dati del sito dal browser, o disinstallare l’app, rimuove i dati conservati sul tuo dispositivo. Ci riserviamo il diritto di sospendere il servizio o i promemoria di chi viola questi Termini, dando avviso quando ragionevolmente possibile.',
+          'Cancellare i dati del sito dal browser, o disinstallare l’app, rimuove i dati conservati sul tuo dispositivo. Ci riserviamo il diritto di sospendere il servizio o i promemoria di chi viola questi Termini, dando avviso quando ragionevolmente possibile.',
         ],
       },
       {

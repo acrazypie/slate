@@ -25,7 +25,7 @@ export const es: LegalDocs = {
       {
         title: 'El sitio web de Slate',
         blocks: [
-          'El sitio web funciona con el mismo planificador en tu navegador. No tiene cuentas ni inicio de sesión. Tus bloques, turnos, rotaciones y ajustes se guardan en el almacenamiento local de tu navegador y no se envían a nuestros servidores. Lo único que el sitio web envía a nuestros servidores son los recordatorios que activas, como se describe más abajo.',
+          'El sitio web funciona con el mismo planificador en tu navegador. No tiene cuentas ni inicio de sesión. Tus bloques, turnos, rotaciones y ajustes se guardan en el almacenamiento local de tu navegador y no se envían a nuestros servidores. El sitio web no envía los datos de tu planificador a nuestros servidores.',
         ],
       },
       {
@@ -37,11 +37,8 @@ export const es: LegalDocs = {
       {
         title: '2. Datos que tratamos',
         blocks: [
-          'Para los recordatorios del sitio web tratamos las siguientes categorías de datos personales:',
           [
-            '**Datos de recordatorios**: una clave aleatoria del dispositivo que se guarda solo en tu navegador. Solo guardamos un hash criptográfico de ella, nunca la clave. Con ella, los elementos de recordatorio que tu navegador nos envía: los títulos y horas de inicio de tus bloques y turnos de las próximas dos semanas, el tiempo de antelación que elegiste y los ajustes de notificaciones. El título forma parte de la notificación que se muestra en tu dispositivo.',
-            '**Suscripción push**: la dirección que tu navegador da para las notificaciones push web (endpoint y claves de cifrado), junto con el idioma de la app.',
-            '**Datos técnicos**: dirección IP y datos técnicos de las peticiones, recogidos por nuestros proveedores de infraestructura (Vercel, Supabase) para la seguridad y el funcionamiento del servicio.',
+            '**Datos técnicos**: dirección IP y datos técnicos de las peticiones, recogidos por nuestros proveedores de infraestructura (Vercel) para la seguridad y el funcionamiento del servicio.',
             '**Almacenamiento**: el sitio guarda tus ajustes y los datos del planificador en el almacenamiento local de tu navegador. No establece cookies de seguimiento, analítica ni marketing.',
           ],
           'En la app no recogemos datos personales. Los datos que introduces en la app se describen arriba y se quedan en tu dispositivo.',
@@ -51,9 +48,7 @@ export const es: LegalDocs = {
         title: '3. Finalidades y bases jurídicas del tratamiento',
         blocks: [
           [
-            '**Prestación de los recordatorios** que activas: art. 6(1)(b) RGPD, ejecución de un contrato.',
             '**Seguridad y prevención de abusos y fraudes**: art. 6(1)(f) RGPD, interés legítimo del responsable.',
-            '**Activar y desactivar los recordatorios**: art. 6(1)(a) RGPD, tu consentimiento, que puedes retirar en cualquier momento.',
             '**Calendario del teléfono y notificaciones en la app**: art. 6(1)(a) RGPD, tu consentimiento, otorgado al conceder el permiso o activar la función. Puedes retirarlo en cualquier momento desde la app o los ajustes del teléfono.',
             '**Comprobación de actualizaciones y aviso de nueva versión** (Android): art. 6(1)(f) RGPD, interés legítimo en que instales la versión actual. Puedes desactivar el aviso en Ajustes › Notificaciones.',
           ],
@@ -63,11 +58,9 @@ export const es: LegalDocs = {
       {
         title: '4. Destinatarios de los datos y proveedores terceros',
         blocks: [
-          'Los datos de recordatorios los tratan proveedores que actúan como encargados del tratamiento (art. 28 RGPD), obligados por contrato a tratarlos solo para los fines indicados:',
+          'Nuestros proveedores de alojamiento y de actualizaciones actúan como encargados del tratamiento (art. 28 RGPD), obligados por contrato a tratar los datos solo para los fines indicados:',
           [
-            '**Supabase Inc.**: guarda los datos de recordatorios y ejecuta las funciones que envían las notificaciones. Los datos se almacenan en servidores situados en Irlanda (UE).',
             '**Vercel Inc.**: alojamiento del sitio web. Empresa con sede en Estados Unidos.',
-            '**Servicios push de los navegadores** (por ejemplo, Google, Mozilla o Apple): entregan cada recordatorio a tu navegador; no los controlamos. Empresa con sede en Estados Unidos.',
             '**GitHub, Inc.**: aloja las versiones de Slate y responde a las comprobaciones de actualización de la app. Empresa con sede en Estados Unidos.',
           ],
           'Ko-fi es un sitio de terceros. La app solo lo abre cuando tocas el enlace.',
@@ -76,13 +69,12 @@ export const es: LegalDocs = {
       {
         title: '5. Transferencias de datos fuera de la UE',
         blocks: [
-          'Vercel Inc., Google LLC y GitHub, Inc. tienen sede en Estados Unidos. Las transferencias a estos proveedores se basan en garantías adecuadas conforme al Capítulo V del RGPD, como las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea y/o la adhesión al Marco de Privacidad de Datos UE-EE. UU., cuando sea aplicable. Puedes pedir al responsable más información sobre estas garantías.',
+          'Vercel Inc. y GitHub, Inc. tienen sede en Estados Unidos. Las transferencias a estos proveedores se basan en garantías adecuadas conforme al Capítulo V del RGPD, como las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea y/o la adhesión al Marco de Privacidad de Datos UE-EE. UU., cuando sea aplicable. Puedes pedir al responsable más información sobre estas garantías.',
         ],
       },
       {
         title: '6. Plazo de conservación',
         blocks: [
-          'Los datos de recordatorios se conservan así. Los elementos se borran cuando pasa su hora de inicio (como máximo un día después) y se sustituyen cada vez que tu navegador se sincroniza. La clave del dispositivo y la suscripción push se conservan hasta que desactivas los recordatorios en Ajustes, lo que las borra de inmediato. Los registros técnicos se conservan un máximo de 12 meses.',
           'Los datos de la app permanecen en tu dispositivo hasta que los borres (Ajustes › Copia de seguridad › borrar todos los datos) o desinstales la app. Los eventos copiados al calendario de tu teléfono siguen ahí hasta que los elimines en esos servicios.',
         ],
       },
@@ -99,7 +91,7 @@ export const es: LegalDocs = {
             'oponerte al tratamiento basado en interés legítimo (art. 21 RGPD);',
             'retirar en cualquier momento el consentimiento dado, sin afectar a la licitud del tratamiento previo.',
           ],
-          'Para los datos guardados solo en tu dispositivo puedes ejercer estos derechos tú mismo: exportar una copia de seguridad, corregir o borrar elementos en la app, o borrar todos los datos. Para los datos de recordatorios del sitio web, puedes desactivar los recordatorios en Ajustes, lo que los borra de nuestros servidores de inmediato. Para cualquier otra cosa, escribe a **egenesio@proton.me**. También tienes derecho a presentar una reclamación ante la autoridad de control competente:',
+          'Para los datos guardados solo en tu dispositivo puedes ejercer estos derechos tú mismo: exportar una copia de seguridad, corregir o borrar elementos en la app, o borrar todos los datos. Para cualquier otra cosa, escribe a **egenesio@proton.me**. También tienes derecho a presentar una reclamación ante la autoridad de control competente:',
           'Garante para la protección de datos personales (Italia), Piazza Venezia 11, 00187 Roma: www.garanteprivacy.it',
         ],
       },
@@ -112,7 +104,7 @@ export const es: LegalDocs = {
       {
         title: '9. Seguridad de los datos',
         blocks: [
-          'La app guarda sus datos en tu dispositivo, donde otras apps no pueden leerlos. Para los recordatorios aplicamos medidas técnicas y organizativas adecuadas: la clave del dispositivo se guarda solo en tu navegador y solo se guarda un hash de ella en nuestros servidores; las conexiones están cifradas (TLS/HTTPS); las tablas de recordatorios no se pueden leer desde el sitio web y solo las usan nuestras funciones de recordatorios; y el acceso está limitado al personal autorizado.',
+          'La app guarda sus datos en tu dispositivo, donde otras apps no pueden leerlos. El sitio web usa conexiones cifradas (TLS/HTTPS), y el acceso a nuestros sistemas está limitado al personal autorizado.',
         ],
       },
       {
@@ -146,7 +138,7 @@ export const es: LegalDocs = {
       {
         title: '2. Sin cuentas y requisitos',
         blocks: [
-          'Slate no tiene cuentas. Tus datos se guardan en el navegador o la app del dispositivo que uses, y eres responsable de mantener ese dispositivo a salvo. Borrar los datos del sitio de tu navegador, o desinstalar la app, elimina los datos guardados en ese dispositivo, y como no hay cuenta no podemos recuperarlos por ti. Los recordatorios del sitio web necesitan un navegador que admita notificaciones push web.',
+          'Slate no tiene cuentas. Tus datos se guardan en el navegador o la app del dispositivo que uses, y eres responsable de mantener ese dispositivo a salvo. Borrar los datos del sitio de tu navegador, o desinstalar la app, elimina los datos guardados en ese dispositivo, y como no hay cuenta no podemos recuperarlos por ti.',
         ],
       },
       {
@@ -164,7 +156,7 @@ export const es: LegalDocs = {
       {
         title: '4. Tu contenido',
         blocks: [
-          'Conservas la plena titularidad de los contenidos que introduces en Slate (títulos de bloques, horas, categorías, turnos). Los contenidos se quedan en tu dispositivo. Los datos de recordatorios solo nos llegan como se describe en nuestra [Política de privacidad](/privacy), y únicamente para ofrecerte los recordatorios que activas. No reclamamos ningún derecho sobre tus contenidos y no los compartimos con terceros salvo lo indicado en la Política de privacidad.',
+          'Conservas la plena titularidad de los contenidos que introduces en Slate (títulos de bloques, horas, categorías, turnos). Los contenidos se quedan en tu dispositivo y no nos llegan. No reclamamos ningún derecho sobre tus contenidos y no los compartimos con terceros.',
         ],
       },
       {
@@ -195,7 +187,7 @@ export const es: LegalDocs = {
       {
         title: '9. Suspensión y terminación',
         blocks: [
-          'Puedes desactivar los recordatorios en cualquier momento en Ajustes, lo que borra los datos de recordatorios guardados para tu navegador. Borrar los datos del sitio en tu navegador, o desinstalar la app, elimina los datos guardados en tu dispositivo. Nos reservamos el derecho de suspender el servicio o los recordatorios de quien incumpla estas Condiciones, avisando cuando sea razonablemente posible.',
+          'Borrar los datos del sitio en tu navegador, o desinstalar la app, elimina los datos guardados en tu dispositivo. Nos reservamos el derecho de suspender el servicio o los recordatorios de quien incumpla estas Condiciones, avisando cuando sea razonablemente posible.',
         ],
       },
       {

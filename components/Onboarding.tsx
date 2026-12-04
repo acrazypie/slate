@@ -2,7 +2,7 @@
 
 // First visit on this device. On a phone that is not installed yet, a first step
 // shows how to add Slate to the home screen (and how to get to the right browser).
-// Then welcome and reminders. Shown once; Skip on every step.
+// Then a short welcome. Shown once; Skip on every step.
 
 import { useState } from 'react';
 import { useI18n } from './LanguageProvider';
@@ -26,7 +26,7 @@ function markOnboarded() {
   }
 }
 
-type StepKind = 'install' | 'welcome' | 'reminders';
+type StepKind = 'install' | 'welcome';
 
 function InstallStep({ guide }: { guide: InstallGuide }) {
   const { t } = useI18n();
@@ -75,7 +75,6 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
     const guide = installGuide();
     const rest: { kind: StepKind; guide: InstallGuide | null }[] = [
       { kind: 'welcome', guide: null },
-      { kind: 'reminders', guide: null },
     ];
     return guide ? [{ kind: 'install', guide }, ...rest] : rest;
   });
@@ -91,9 +90,7 @@ export function Onboarding({ onDone }: { onDone: () => void }) {
   const title =
     current.kind === 'install'
       ? { before: o.installTitleBefore, accent: o.installTitleAccent, lede: o.installLede }
-      : current.kind === 'welcome'
-        ? { before: o.titleBefore, accent: o.titleAccent, lede: o.lede }
-        : { before: o.remTitleBefore, accent: o.remTitleAccent, lede: o.remLede };
+      : { before: o.titleBefore, accent: o.titleAccent, lede: o.lede };
 
   return (
     <div className="fixed inset-0 z-50 bg-bg flex flex-col">

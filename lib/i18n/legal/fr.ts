@@ -25,7 +25,7 @@ export const fr: LegalDocs = {
       {
         title: 'Le site web de Slate',
         blocks: [
-          'Le site web utilise le même planificateur dans votre navigateur. Il n’a ni comptes ni connexion. Vos blocs, services, rotations et réglages sont enregistrés dans le stockage local de votre navigateur et ne sont pas envoyés à nos serveurs. Les seules données que le site envoie à nos serveurs sont les rappels que vous activez, comme décrit ci-dessous.',
+          'Le site web utilise le même planificateur dans votre navigateur. Il n’a ni comptes ni connexion. Vos blocs, services, rotations et réglages sont enregistrés dans le stockage local de votre navigateur et ne sont pas envoyés à nos serveurs. Le site n’envoie pas vos données de planification à nos serveurs.',
         ],
       },
       {
@@ -37,11 +37,8 @@ export const fr: LegalDocs = {
       {
         title: '2. Données traitées',
         blocks: [
-          'Pour les rappels sur le site web, nous traitons les catégories de données personnelles suivantes :',
           [
-            '**Données de rappel** : une clé aléatoire de l’appareil, conservée uniquement dans votre navigateur. Nous ne conservons qu’un hachage cryptographique de cette clé, jamais la clé. Avec elle, les éléments de rappel que votre navigateur nous transmet : les titres et heures de début de vos blocs et services des deux prochaines semaines, le délai choisi et les réglages de notification. Le titre fait partie de la notification affichée sur votre appareil.',
-            '**Abonnement push** : l’adresse que votre navigateur fournit pour les notifications push (point de terminaison et clés de chiffrement), avec la langue de l’application.',
-            '**Données techniques** : adresse IP et données techniques des requêtes, collectées par nos prestataires d’infrastructure (Vercel, Supabase) pour la sécurité et le fonctionnement du service.',
+            '**Données techniques** : adresse IP et données techniques des requêtes, collectées par nos prestataires d’infrastructure (Vercel) pour la sécurité et le fonctionnement du service.',
             '**Stockage** : le site conserve vos réglages et vos données de planning dans le stockage local de votre navigateur. Il ne dépose aucun cookie de suivi, d’analyse ou de marketing.',
           ],
           'Dans l’application, nous ne collectons aucune donnée personnelle. Les données que vous saisissez dans l’application sont décrites ci-dessus et restent sur votre appareil.',
@@ -51,9 +48,7 @@ export const fr: LegalDocs = {
         title: '3. Finalités et bases juridiques du traitement',
         blocks: [
           [
-            '**Fourniture des rappels** que vous activez : art. 6(1)(b) RGPD, exécution d’un contrat.',
             '**Sécurité et prévention des abus et de la fraude** : art. 6(1)(f) RGPD, intérêt légitime du responsable.',
-            '**Activation et désactivation des rappels** : art. 6(1)(a) RGPD, votre consentement, que vous pouvez retirer à tout moment.',
             '**Calendrier du téléphone et notifications dans l’application** : art. 6(1)(a) RGPD, votre consentement, donné lorsque vous accordez l’autorisation ou activez la fonction. Vous pouvez le retirer à tout moment dans l’application ou dans les réglages de votre téléphone.',
             '**Vérification des mises à jour et avis de nouvelle version** (Android) : art. 6(1)(f) RGPD, intérêt légitime à vous faire installer la version actuelle. Vous pouvez désactiver l’avis dans Réglages › Notifications.',
           ],
@@ -63,11 +58,9 @@ export const fr: LegalDocs = {
       {
         title: '4. Destinataires des données et prestataires tiers',
         blocks: [
-          'Les données de rappel sont traitées par des prestataires agissant en qualité de sous-traitants (art. 28 RGPD), liés par contrat à ne les traiter que pour les finalités énoncées ci-dessus :',
+          'Nos prestataires d’hébergement et de mises à jour agissent en qualité de sous-traitants (art. 28 RGPD), liés par contrat à ne traiter les données que pour les finalités énoncées ci-dessus :',
           [
-            '**Supabase Inc.** : conserve les données de rappel et exécute les fonctions qui envoient les notifications. Les données sont stockées sur des serveurs situés en Irlande (UE).',
             '**Vercel Inc.** : hébergement du site web. Société basée aux États-Unis.',
-            '**Services push des navigateurs** (par exemple Google, Mozilla ou Apple) : ils acheminent chaque rappel vers votre navigateur ; nous ne les contrôlons pas. Société établie aux États-Unis.',
             '**GitHub, Inc.** : héberge les versions de Slate et répond aux vérifications de mise à jour de l’application. Société basée aux États-Unis.',
           ],
           'Ko-fi est un site tiers. L’application ne l’ouvre que lorsque vous touchez le lien.',
@@ -76,13 +69,12 @@ export const fr: LegalDocs = {
       {
         title: '5. Transferts de données hors de l’UE',
         blocks: [
-          'Vercel Inc., Google LLC et GitHub, Inc. sont basés aux États-Unis. Les transferts vers ces prestataires reposent sur des garanties appropriées au titre du chapitre V du RGPD, telles que les clauses contractuelles types approuvées par la Commission européenne et/ou l’adhésion au Data Privacy Framework UE-États-Unis, le cas échéant. Vous pouvez demander au responsable du traitement plus d’informations sur ces garanties.',
+          'Vercel Inc. et GitHub, Inc. sont basés aux États-Unis. Les transferts vers ces prestataires reposent sur des garanties appropriées au titre du chapitre V du RGPD, telles que les clauses contractuelles types approuvées par la Commission européenne et/ou l’adhésion au Data Privacy Framework UE-États-Unis, le cas échéant. Vous pouvez demander au responsable du traitement plus d’informations sur ces garanties.',
         ],
       },
       {
         title: '6. Durée de conservation',
         blocks: [
-          'Les données de rappel sont conservées ainsi. Les éléments sont supprimés une fois leur heure de début passée (au plus tard un jour après) et remplacés à chaque synchronisation de votre navigateur. La clé de l’appareil et l’abonnement push sont conservés jusqu’à ce que vous désactiviez les rappels dans les réglages, ce qui les supprime immédiatement. Les journaux techniques sont conservés 12 mois au maximum.',
           'Les données de l’application restent sur votre appareil jusqu’à ce que vous les effaciez (Réglages › Sauvegarde › effacer toutes les données) ou que vous désinstalliez l’application. Les événements copiés dans votre agenda du téléphone y restent jusqu’à ce que vous les supprimiez dans ces services.',
         ],
       },
@@ -99,7 +91,7 @@ export const fr: LegalDocs = {
             's’opposer au traitement fondé sur l’intérêt légitime (art. 21 RGPD) ;',
             'retirer à tout moment le consentement donné, sans remettre en cause la licéité du traitement effectué auparavant.',
           ],
-          'Pour les données conservées uniquement sur votre appareil, vous pouvez exercer ces droits vous-même : exporter une sauvegarde, corriger ou supprimer des éléments dans l’application, ou effacer toutes les données. Pour les données de rappel du site web, vous pouvez désactiver les rappels dans les réglages, ce qui les supprime immédiatement de nos serveurs. Pour tout le reste, écrivez à **egenesio@proton.me**. Vous avez également le droit d’introduire une réclamation auprès de l’autorité de contrôle compétente :',
+          'Pour les données conservées uniquement sur votre appareil, vous pouvez exercer ces droits vous-même : exporter une sauvegarde, corriger ou supprimer des éléments dans l’application, ou effacer toutes les données. Pour tout le reste, écrivez à **egenesio@proton.me**. Vous avez également le droit d’introduire une réclamation auprès de l’autorité de contrôle compétente :',
           'Garante per la protezione dei dati personali (autorité italienne de protection des données), Piazza Venezia 11, 00187 Rome : www.garanteprivacy.it',
         ],
       },
@@ -112,7 +104,7 @@ export const fr: LegalDocs = {
       {
         title: '9. Sécurité des données',
         blocks: [
-          'L’application conserve ses données sur votre appareil, où les autres applications ne peuvent pas les lire. Pour les rappels, nous appliquons des mesures techniques et organisationnelles appropriées : la clé de l’appareil n’est conservée que dans votre navigateur et seul un hachage est stocké sur nos serveurs ; les connexions sont chiffrées (TLS/HTTPS) ; les tables de rappel ne peuvent pas être lues depuis le site web et ne sont utilisées que par nos fonctions de rappel ; l’accès est limité au personnel autorisé.',
+          'L’application conserve ses données sur votre appareil, où les autres applications ne peuvent pas les lire. Le site utilise des connexions chiffrées (TLS/HTTPS), et l’accès à nos systèmes est limité au personnel autorisé.',
         ],
       },
       {
@@ -146,7 +138,7 @@ export const fr: LegalDocs = {
       {
         title: '2. Absence de comptes et conditions requises',
         blocks: [
-          'Slate n’a pas de comptes. Vos données sont conservées dans le navigateur ou l’application de l’appareil que vous utilisez, et vous êtes responsable de la sécurité de cet appareil. Effacer les données du site dans votre navigateur, ou désinstaller l’application, supprime les données conservées sur cet appareil ; comme il n’y a pas de compte, nous ne pouvons pas les récupérer pour vous. Les rappels sur le site web nécessitent un navigateur prenant en charge les notifications push.',
+          'Slate n’a pas de comptes. Vos données sont conservées dans le navigateur ou l’application de l’appareil que vous utilisez, et vous êtes responsable de la sécurité de cet appareil. Effacer les données du site dans votre navigateur, ou désinstaller l’application, supprime les données conservées sur cet appareil ; comme il n’y a pas de compte, nous ne pouvons pas les récupérer pour vous.',
         ],
       },
       {
@@ -164,7 +156,7 @@ export const fr: LegalDocs = {
       {
         title: '4. Vos contenus',
         blocks: [
-          'Vous conservez la pleine propriété des contenus que vous saisissez dans Slate (titres de blocs, heures, catégories, services). Les contenus restent sur votre appareil. Les données de rappel ne nous sont transmises que comme décrit dans notre [Politique de confidentialité](/privacy), et uniquement pour fournir les rappels que vous activez. Nous ne revendiquons aucun droit sur vos contenus et ne les partageons pas avec des tiers, sauf comme indiqué dans la Politique de confidentialité.',
+          'Vous conservez la pleine propriété des contenus que vous saisissez dans Slate (titres de blocs, heures, catégories, services). Les contenus restent sur votre appareil et ne nous sont pas transmis. Nous ne revendiquons aucun droit sur vos contenus et ne les partageons pas avec des tiers.',
         ],
       },
       {
@@ -195,7 +187,7 @@ export const fr: LegalDocs = {
       {
         title: '9. Suspension et résiliation',
         blocks: [
-          'Vous pouvez désactiver les rappels à tout moment dans les réglages, ce qui supprime les données de rappel conservées pour votre navigateur. Effacer les données du site dans votre navigateur, ou désinstaller l’application, supprime les données conservées sur votre appareil. Nous nous réservons le droit de suspendre le service ou les rappels de toute personne qui enfreint ces conditions, en la prévenant lorsque c’est raisonnablement possible.',
+          'Effacer les données du site dans votre navigateur, ou désinstaller l’application, supprime les données conservées sur votre appareil. Nous nous réservons le droit de suspendre le service ou les rappels de toute personne qui enfreint ces conditions, en la prévenant lorsque c’est raisonnablement possible.',
         ],
       },
       {

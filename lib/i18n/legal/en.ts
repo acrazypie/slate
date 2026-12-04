@@ -25,7 +25,7 @@ export const en: LegalDocs = {
       {
         title: 'The Slate website',
         blocks: [
-          'The website runs the same planner in your browser. It has no accounts and no sign-in. Your blocks, shifts, rotations and settings are stored in your browser’s local storage and are not sent to us. The only things the website sends to our servers are the reminders you turn on, as described below.',
+          'The website runs the same planner in your browser. It has no accounts and no sign-in. Your blocks, shifts, rotations and settings are stored in your browser’s local storage and are not sent to us. The website does not send your planner data to our servers.',
         ],
       },
       {
@@ -37,11 +37,8 @@ export const en: LegalDocs = {
       {
         title: '2. Data we collect',
         blocks: [
-          'For reminders on the website we process the following categories of personal data:',
           [
-            '**Reminder data**: a random device key kept only in your browser. We store only a cryptographic hash of it, never the key. With it, the reminder items your browser sends us: the titles and start times of your blocks and shifts for the next two weeks, the lead time you chose, and the notification settings. The title is part of the notification shown on your device.',
-            '**Push subscription**: the address your browser gives for web push notifications (endpoint and encryption keys), with the language of the app.',
-            '**Technical data**: IP address and technical request data, collected by our infrastructure providers (Vercel, Supabase) for the security and operation of the service.',
+            '**Technical data**: IP address and technical request data, collected by our infrastructure providers (Vercel) for the security and operation of the service.',
             '**Storage**: the website keeps your settings and your planner data in your browser’s local storage. It sets no tracking, analytics or marketing cookies.',
           ],
           'For the app we collect no personal data. The data you enter in the app is described above and stays on your device.',
@@ -51,9 +48,7 @@ export const en: LegalDocs = {
         title: '3. Purposes and legal basis of processing',
         blocks: [
           [
-            '**Providing reminders** you turn on: Art. 6(1)(b) GDPR, performance of a contract.',
             '**Security and the prevention of abuse and fraud**: Art. 6(1)(f) GDPR, legitimate interest of the controller.',
-            '**Turning reminders on and off**: Art. 6(1)(a) GDPR, your consent, which you can withdraw at any time.',
             '**Phone calendar and notification features in the app**: Art. 6(1)(a) GDPR, your consent, given when you grant the permission or turn the feature on. You can withdraw it at any time in the app or in your phone’s settings.',
             '**Update checks and the new-version notice** (Android): Art. 6(1)(f) GDPR, the legitimate interest in letting you install the current version. You can turn the notice off in Settings › Notifications.',
           ],
@@ -63,11 +58,9 @@ export const en: LegalDocs = {
       {
         title: '4. Recipients of the data and third-party providers',
         blocks: [
-          'Reminder data is processed by providers acting as data processors (Art. 28 GDPR), bound by contract to process it only for the purposes set out above:',
+          'Our hosting and update providers act as data processors (Art. 28 GDPR), bound by contract to process data only for the purposes set out above:',
           [
-            '**Supabase Inc.**: stores the reminder data and runs the functions that send the notifications. Data is stored on servers located in Ireland (EU).',
             '**Vercel Inc.**: hosting of the website. A company based in the United States.',
-            '**Browser push services** (for example Google, Mozilla or Apple) deliver each reminder to your browser; we do not control them. A company based in the United States.',
             '**GitHub, Inc.**: hosts the Slate releases and answers the app’s update checks. A company based in the United States.',
           ],
           'Ko-fi is a third-party site. The app only opens it when you tap the link.',
@@ -76,13 +69,12 @@ export const en: LegalDocs = {
       {
         title: '5. Transfers of data outside the EU',
         blocks: [
-          'Vercel Inc., Google LLC and GitHub, Inc. are based in the United States. Transfers to these providers rely on appropriate safeguards under Chapter V of the GDPR, such as the Standard Contractual Clauses approved by the European Commission and/or participation in the EU-US Data Privacy Framework, where applicable. You can ask the controller for more information about these safeguards.',
+          'Vercel Inc. and GitHub, Inc. are based in the United States. Transfers to these providers rely on appropriate safeguards under Chapter V of the GDPR, such as the Standard Contractual Clauses approved by the European Commission and/or participation in the EU-US Data Privacy Framework, where applicable. You can ask the controller for more information about these safeguards.',
         ],
       },
       {
         title: '6. Retention period',
         blocks: [
-          'Reminder data is kept as follows. Items are deleted once their start time has passed (at most a day later) and are replaced each time your browser syncs. Your device key and push subscription are kept until you turn reminders off in Settings, which deletes them at once. Technical logs are kept for a maximum of 12 months.',
           'App data stays on your device until you erase it (Settings › Backup › erase all data) or uninstall the app. Events copied into your phone calendar remain there until you delete them in those services.',
         ],
       },
@@ -99,7 +91,7 @@ export const en: LegalDocs = {
             'object to processing based on legitimate interest (Art. 21 GDPR);',
             'withdraw at any time any consent you have given, without affecting the lawfulness of processing already carried out.',
           ],
-          'For data kept only on your device, you can exercise these rights yourself: export a backup, correct or delete items in the app, or erase all data. For reminder data on the website, you can turn reminders off in Settings, which deletes it from our servers at once. For anything else, write to **egenesio@proton.me**. You also have the right to lodge a complaint with the competent supervisory authority:',
+          'For data kept only on your device, you can exercise these rights yourself: export a backup, correct or delete items in the app, or erase all data. For anything else, write to **egenesio@proton.me**. You also have the right to lodge a complaint with the competent supervisory authority:',
           'Italian Data Protection Authority (Garante per la protezione dei dati personali), Piazza Venezia 11, 00187 Rome, Italy: www.garanteprivacy.it',
         ],
       },
@@ -112,7 +104,7 @@ export const en: LegalDocs = {
       {
         title: '9. Data security',
         blocks: [
-          'The app stores its data on your device, which other apps cannot read. For reminders we take appropriate technical and organisational measures: the device key is kept only in your browser and only a hash of it is stored on our servers; connections are encrypted (TLS/HTTPS); the reminder tables cannot be read through the website and are used only by our reminder functions; and access is limited to authorised personnel.',
+          'The app stores its data on your device, which other apps cannot read. The website uses encrypted connections (TLS/HTTPS), and access to our systems is limited to authorised personnel.',
         ],
       },
       {
@@ -146,7 +138,7 @@ export const en: LegalDocs = {
       {
         title: '2. No accounts and requirements',
         blocks: [
-          'Slate has no accounts. Your data is kept in the browser or the app on the device you use, and you are responsible for keeping that device safe. Clearing your browser’s site data, or uninstalling the app, removes the data stored on that device, and because there is no account we cannot recover it for you. Website reminders need a browser that supports web push notifications.',
+          'Slate has no accounts. Your data is kept in the browser or the app on the device you use, and you are responsible for keeping that device safe. Clearing your browser’s site data, or uninstalling the app, removes the data stored on that device, and because there is no account we cannot recover it for you.',
         ],
       },
       {
@@ -164,7 +156,7 @@ export const en: LegalDocs = {
       {
         title: '4. Your content',
         blocks: [
-          'You keep full ownership of the content you put into Slate (block titles, times, categories, shifts). Content stays on your device. Reminder data is sent to us only as described in our [Privacy Policy](/privacy), and only to provide the reminders you turn on. We claim no rights over your content and do not share it with third parties other than as set out in the Privacy Policy.',
+          'You keep full ownership of the content you put into Slate (block titles, times, categories, shifts). Content stays on your device and is not sent to us. We claim no rights over your content and do not share it with third parties.',
         ],
       },
       {
@@ -195,7 +187,7 @@ export const en: LegalDocs = {
       {
         title: '9. Suspension and termination',
         blocks: [
-          'You can turn reminders off at any time in Settings, which deletes the reminder data stored for your browser. Clearing the site data in your browser, or uninstalling the app, removes the data stored on your device. We reserve the right to suspend the Service or the reminders for anyone who breaks these Terms, giving notice where reasonably possible.',
+          'Clearing the site data in your browser, or uninstalling the app, removes the data stored on your device. We reserve the right to suspend the Service or the reminders for anyone who breaks these Terms, giving notice where reasonably possible.',
         ],
       },
       {
