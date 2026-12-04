@@ -4,7 +4,7 @@ export const nl: LegalDocs = {
   privacy: {
     description:
       'Hoe Slate de persoonsgegevens van zijn gebruikers verwerkt, op grond van Verordening (EU) 2016/679 (AVG).',
-    updated: 'Laatst bijgewerkt: 25 november 2026',
+    updated: 'Laatst bijgewerkt: 4 december 2026',
     intro: [
       'Dit beleid beschrijft hoe Slate persoonsgegevens verwerkt: de Android- en iOS-app en de website van Slate. Het is opgesteld conform artikel 13 van Verordening (EU) 2016/679 (“AVG”) en het Italiaanse Wetsbesluit 196/2003, zoals gewijzigd door Wetsbesluit 101/2018 (de “Italiaanse privacycode”).',
     ],
@@ -15,10 +15,9 @@ export const nl: LegalDocs = {
           'De Slate-app bewaart je gegevens op je telefoon. Hij heeft geen account en geen server die wij beheren: blokken, diensten, rotaties, instellingen en herinneringen blijven alleen op het toestel. Wij ontvangen ze niet. De app bevat geen analyse, advertenties of tracking.',
           [
             '**Agenda’s op de telefoon** (Android en iOS). Als je toegang tot de agenda toestaat, toont de app de afspraken uit de agenda’s op je telefoon en kopieert hij, als je dat kiest, je blokken en diensten naar een agenda. Dit gebeurt op het toestel; wij sturen niets op.',
-            '**Google Agenda** (optioneel, Android; nog niet beschikbaar op iOS). Als je inlogt met Google en synchronisatie aanzet, verbindt de app rechtstreeks vanaf je telefoon met de Google Agenda-dienst, met de machtigingen die je goedkeurt: afspraken lezen en schrijven en je agenda’s opvragen. Blokken worden gekopieerd naar een agenda met de naam “Slate” in je Google-account, en je Google-afspraken worden ernaast getoond. Het Google-toegangstoken wordt op het toestel bewaard en wordt niet naar een server van ons gestuurd. Het gebruik en de doorgifte aan andere apps van informatie die Slate van Google-API’s ontvangt, voldoen aan de Google API Services User Data Policy, inclusief de eisen van “Limited Use”. Je kunt de toegang op elk moment intrekken in je Google-account of door de synchronisatie in de app uit te zetten.',
             '**Herinneringen en meldingen**. Herinneringen vóór afspraken en diensten worden door je telefoon ingepland en getoond. Ze gebruiken geen server. Je kunt ze wijzigen of uitzetten in Instellingen › Meldingen.',
             '**Controle op updates** (Android). Ongeveer elke zes uur vraagt de app aan GitHub (api.github.com) of er een nieuwere versie van Slate is. Wanneer je kiest een update te installeren, wordt de APK van GitHub gedownload en wordt de SHA-256-controlesom gecontroleerd vóór de installatie. GitHub ontvangt de technische gegevens die zo’n verzoek meebrengt, zoals je IP-adres, volgens de eigen privacyverklaring van GitHub.',
-            '**Ko-fi**. De steunlink opent ko-fi.com in je browser. De app stuurt niets naar Ko-fi. Op eventuele donaties is het privacybeleid van Ko-fi van toepassing.',
+            'Slate kan af en toe een melding tonen, die je in Instellingen › Meldingen kunt uitzetten, met het verzoek de app te steunen op Ko-fi. De melding wordt op je telefoon gemaakt en de app stuurt niets naar Ko-fi. Met een tik opent ko-fi.com in je browser. Op eventuele donaties is het privacybeleid van Ko-fi van toepassing.',
             '**Back-ups**. Je kunt je gegevens exporteren naar een bestand en later weer importeren. Het bestand wordt opgeslagen waar jij kiest en wordt nooit naar ons gestuurd. Wie het bestand heeft, kan het lezen: bewaar het zorgvuldig.',
           ],
         ],
@@ -55,7 +54,7 @@ export const nl: LegalDocs = {
             '**Het leveren van herinneringen** die je aanzet: art. 6(1)(b) AVG, uitvoering van een overeenkomst.',
             '**Beveiliging en voorkomen van misbruik en fraude**: art. 6(1)(f) AVG, gerechtvaardigd belang van de verwerkingsverantwoordelijke.',
             '**Herinneringen aan- en uitzetten**: art. 6(1)(a) AVG, je toestemming, die je op elk moment kunt intrekken.',
-            '**Telefoonagenda, Google Agenda en meldingen in de app**: art. 6(1)(a) AVG, je toestemming, gegeven wanneer je de machtiging verleent of de functie aanzet. Je kunt die op elk moment intrekken in de app of in de instellingen van je telefoon.',
+            '**Telefoonagenda en meldingen in de app**: art. 6(1)(a) AVG, je toestemming, gegeven wanneer je de machtiging verleent of de functie aanzet. Je kunt die op elk moment intrekken in de app of in de instellingen van je telefoon.',
             '**Controle op updates en melding van een nieuwe versie** (Android): art. 6(1)(f) AVG, gerechtvaardigd belang om je de actuele versie te laten installeren. Je kunt de melding uitzetten in Instellingen › Meldingen.',
           ],
           'Wij doen geen directe marketing, profilering of reclame op basis van je gegevens.',
@@ -68,7 +67,7 @@ export const nl: LegalDocs = {
           [
             '**Supabase Inc.**: bewaart de herinneringsgegevens en voert de functies uit die de meldingen versturen. Gegevens worden opgeslagen op servers in Ierland (EU).',
             '**Vercel Inc.**: hosting van de website. Bedrijf gevestigd in de Verenigde Staten.',
-            '**Pushdiensten van browsers** (bijvoorbeeld Google, Mozilla of Apple): zij bezorgen elke herinnering bij je browser; wij beheren ze niet. Google ontvangt ook de verzoeken die je doet als je Google Agenda in de app koppelt. Een bedrijf gevestigd in de Verenigde Staten.',
+            '**Pushdiensten van browsers** (bijvoorbeeld Google, Mozilla of Apple): zij bezorgen elke herinnering bij je browser; wij beheren ze niet. Een bedrijf gevestigd in de Verenigde Staten.',
             '**GitHub, Inc.**: host de Slate-releases en beantwoordt de updatecontroles van de app. Bedrijf gevestigd in de Verenigde Staten.',
           ],
           'Ko-fi is een site van derden. De app opent die alleen als je de link aantikt.',
@@ -84,7 +83,7 @@ export const nl: LegalDocs = {
         title: '6. Bewaartermijn',
         blocks: [
           'Herinneringsgegevens worden zo bewaard. Items worden verwijderd zodra hun starttijd is verstreken (uiterlijk een dag later) en elke keer vervangen wanneer je browser synchroniseert. De apparaatsleutel en het pushabonnement blijven bewaard tot je herinneringen uitzet in de instellingen, wat ze direct verwijdert. Technische logs worden maximaal 12 maanden bewaard.',
-          'Gegevens van de app blijven op je toestel totdat je ze wist (Instellingen › Back-up › alle gegevens wissen) of de app verwijdert. Afspraken die zijn gekopieerd naar je Google- of telefoonagenda blijven daar staan totdat je ze in die diensten verwijdert.',
+          'Gegevens van de app blijven op je toestel totdat je ze wist (Instellingen › Back-up › alle gegevens wissen) of de app verwijdert. Afspraken die zijn gekopieerd naar je telefoonagenda blijven daar staan totdat je ze in die diensten verwijdert.',
         ],
       },
       {
@@ -133,7 +132,7 @@ export const nl: LegalDocs = {
 
   terms: {
     description: 'Voorwaarden voor het gebruik van de Slate-app en -website.',
-    updated: 'Laatst bijgewerkt: 25 november 2026',
+    updated: 'Laatst bijgewerkt: 4 december 2026',
     intro: [
       'Deze Gebruiksvoorwaarden (“Voorwaarden”) regelen het gebruik van Slate (de “Dienst”), de Android- en iOS-app en de website, aangeboden door **Matteo Genesio** (“de Eigenaar”, “wij”). Door de Dienst te gebruiken accepteer je deze Voorwaarden volledig.',
     ],
@@ -171,7 +170,7 @@ export const nl: LegalDocs = {
       {
         title: '5. Machtigingen en diensten van derden',
         blocks: [
-          'Als je toegang tot de agenda toestaat, of inlogt met Google om met Google Agenda te synchroniseren, ben je verantwoordelijk voor de machtigingen die je verleent. Google, GitHub en Ko-fi zijn diensten van derden met eigen voorwaarden en privacyverklaringen; de app verbindt alleen met hen op de manier die in het [Privacybeleid](/privacy) is beschreven.',
+          'Als je toegang tot de agenda toestaat, ben je verantwoordelijk voor de machtigingen die je verleent. GitHub en Ko-fi zijn diensten van derden met eigen voorwaarden en privacyverklaringen; de app verbindt alleen met hen op de manier die in het [Privacybeleid](/privacy) is beschreven.',
           'Updates zijn optioneel. De app kan je laten weten dat er een nieuwe versie is, maar jij beslist of en wanneer je die installeert.',
         ],
       },

@@ -4,7 +4,7 @@ export const es: LegalDocs = {
   privacy: {
     description:
       'Cómo Slate trata los datos personales de sus usuarios, conforme al Reglamento (UE) 2016/679 (RGPD).',
-    updated: 'Última actualización: 28 de noviembre de 2026',
+    updated: 'Última actualización: 4 de diciembre de 2026',
     intro: [
       'Esta política describe cómo trata Slate los datos personales: la app para Android e iOS y el sitio web de Slate. Se redacta conforme al artículo 13 del Reglamento (UE) 2016/679 («RGPD») y al Decreto Legislativo italiano 196/2003, modificado por el Decreto Legislativo 101/2018 (el «Código de Privacidad italiano»).',
     ],
@@ -15,10 +15,9 @@ export const es: LegalDocs = {
           'La app Slate guarda tus datos en el teléfono. No tiene cuenta ni servidor gestionado por nosotros: bloques, turnos, rotaciones, ajustes y recordatorios se quedan solo en el dispositivo. No los recibimos. La app no contiene analítica, publicidad ni seguimiento.',
           [
             '**Calendarios del teléfono** (Android e iOS). Si permites el acceso al calendario, la app muestra los eventos de los calendarios del teléfono y, si lo eliges, copia tus bloques y turnos a un calendario. Todo ocurre en el dispositivo; no enviamos nada.',
-            '**Google Calendar** (opcional, Android; todavía no disponible en iOS). Si inicias sesión con Google y activas la sincronización, la app se conecta directamente desde el teléfono al servicio Google Calendar, con los permisos que apruebas: leer y escribir eventos y listar tus calendarios. Los bloques se copian a un calendario llamado «Slate» en tu cuenta de Google, y tus eventos de Google se muestran junto a ellos. El token de acceso de Google se guarda en el dispositivo y no se envía a ningún servidor nuestro. El uso y la transferencia a cualquier otra app de la información recibida de las API de Google por parte de Slate cumplen la Google API Services User Data Policy, incluidos sus requisitos de «Limited Use». Puedes revocar el acceso en cualquier momento desde tu cuenta de Google o desactivando la sincronización en la app.',
             '**Recordatorios y notificaciones**. Los recordatorios antes de eventos y turnos los programa y muestra el teléfono. No usan ningún servidor. Puedes cambiarlos o desactivarlos en Ajustes › Notificaciones.',
             '**Comprobación de actualizaciones** (Android). Aproximadamente cada seis horas, la app consulta a GitHub (api.github.com) si existe una versión más reciente de Slate. Cuando eliges instalar una actualización, el APK se descarga de GitHub y se verifica su suma SHA-256 antes de instalarlo. GitHub recibe los datos técnicos que lleva cualquier solicitud de este tipo, como tu dirección IP, según su propia declaración de privacidad.',
-            '**Ko-fi**. El enlace de apoyo abre ko-fi.com en el navegador. La app no envía nada a Ko-fi. Para cualquier donación se aplica la política de privacidad de Ko-fi.',
+            'Slate puede mostrar de vez en cuando un aviso, que puedes desactivar en Ajustes › Notificaciones, para pedirte que apoyes la app en Ko-fi. El aviso se crea en tu teléfono y la app no envía nada a Ko-fi. Al tocarlo se abre ko-fi.com en el navegador. Para cualquier donación se aplica la política de privacidad de Ko-fi.',
             '**Copias de seguridad**. Puedes exportar tus datos a un archivo y volver a importarlos. El archivo se guarda donde tú elijas y nunca nos llega. Quien tenga el archivo puede leerlo, así que guárdalo con cuidado.',
           ],
         ],
@@ -55,7 +54,7 @@ export const es: LegalDocs = {
             '**Prestación de los recordatorios** que activas: art. 6(1)(b) RGPD, ejecución de un contrato.',
             '**Seguridad y prevención de abusos y fraudes**: art. 6(1)(f) RGPD, interés legítimo del responsable.',
             '**Activar y desactivar los recordatorios**: art. 6(1)(a) RGPD, tu consentimiento, que puedes retirar en cualquier momento.',
-            '**Calendario del teléfono, Google Calendar y notificaciones en la app**: art. 6(1)(a) RGPD, tu consentimiento, otorgado al conceder el permiso o activar la función. Puedes retirarlo en cualquier momento desde la app o los ajustes del teléfono.',
+            '**Calendario del teléfono y notificaciones en la app**: art. 6(1)(a) RGPD, tu consentimiento, otorgado al conceder el permiso o activar la función. Puedes retirarlo en cualquier momento desde la app o los ajustes del teléfono.',
             '**Comprobación de actualizaciones y aviso de nueva versión** (Android): art. 6(1)(f) RGPD, interés legítimo en que instales la versión actual. Puedes desactivar el aviso en Ajustes › Notificaciones.',
           ],
           'No realizamos marketing directo, perfilado ni publicidad basados en tus datos.',
@@ -68,7 +67,7 @@ export const es: LegalDocs = {
           [
             '**Supabase Inc.**: guarda los datos de recordatorios y ejecuta las funciones que envían las notificaciones. Los datos se almacenan en servidores situados en Irlanda (UE).',
             '**Vercel Inc.**: alojamiento del sitio web. Empresa con sede en Estados Unidos.',
-            '**Servicios push de los navegadores** (por ejemplo, Google, Mozilla o Apple): entregan cada recordatorio a tu navegador; no los controlamos. Google también recibe las peticiones que haces si conectas Google Calendar en la app. Empresa con sede en Estados Unidos.',
+            '**Servicios push de los navegadores** (por ejemplo, Google, Mozilla o Apple): entregan cada recordatorio a tu navegador; no los controlamos. Empresa con sede en Estados Unidos.',
             '**GitHub, Inc.**: aloja las versiones de Slate y responde a las comprobaciones de actualización de la app. Empresa con sede en Estados Unidos.',
           ],
           'Ko-fi es un sitio de terceros. La app solo lo abre cuando tocas el enlace.',
@@ -84,7 +83,7 @@ export const es: LegalDocs = {
         title: '6. Plazo de conservación',
         blocks: [
           'Los datos de recordatorios se conservan así. Los elementos se borran cuando pasa su hora de inicio (como máximo un día después) y se sustituyen cada vez que tu navegador se sincroniza. La clave del dispositivo y la suscripción push se conservan hasta que desactivas los recordatorios en Ajustes, lo que las borra de inmediato. Los registros técnicos se conservan un máximo de 12 meses.',
-          'Los datos de la app permanecen en tu dispositivo hasta que los borres (Ajustes › Copia de seguridad › borrar todos los datos) o desinstales la app. Los eventos copiados a tus calendarios de Google o del teléfono siguen ahí hasta que los elimines en esos servicios.',
+          'Los datos de la app permanecen en tu dispositivo hasta que los borres (Ajustes › Copia de seguridad › borrar todos los datos) o desinstales la app. Los eventos copiados al calendario de tu teléfono siguen ahí hasta que los elimines en esos servicios.',
         ],
       },
       {
@@ -133,7 +132,7 @@ export const es: LegalDocs = {
 
   terms: {
     description: 'Condiciones de uso de la app y del sitio Slate.',
-    updated: 'Última actualización: 28 de noviembre de 2026',
+    updated: 'Última actualización: 4 de diciembre de 2026',
     intro: [
       'Estas Condiciones de servicio («Condiciones») regulan el uso de Slate (el «Servicio»), la app para Android e iOS y el sitio web, prestados por **Matteo Genesio** («el Titular», «nosotros»). Al usar el Servicio aceptas estas Condiciones en su totalidad.',
     ],
@@ -171,7 +170,7 @@ export const es: LegalDocs = {
       {
         title: '5. Permisos y servicios de terceros',
         blocks: [
-          'Si permites el acceso al calendario, o inicias sesión con Google para sincronizar con Google Calendar, eres responsable de los permisos que concedes. Google, GitHub y Ko-fi son servicios de terceros con sus propias condiciones y políticas de privacidad; la app se conecta a ellos solo en los términos descritos en la [Política de privacidad](/privacy).',
+          'Si permites el acceso al calendario, eres responsable de los permisos que concedes. GitHub y Ko-fi son servicios de terceros con sus propias condiciones y políticas de privacidad; la app se conecta a ellos solo en los términos descritos en la [Política de privacidad](/privacy).',
           'Las actualizaciones son opcionales. La app puede avisarte de que hay una nueva versión, pero tú decides si instalarla y cuándo.',
         ],
       },

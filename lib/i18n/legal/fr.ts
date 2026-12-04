@@ -4,7 +4,7 @@ export const fr: LegalDocs = {
   privacy: {
     description:
       'Comment Slate traite les données personnelles de ses utilisateurs, au regard du règlement (UE) 2016/679 (RGPD).',
-    updated: 'Dernière mise à jour : 28 novembre 2026',
+    updated: 'Dernière mise à jour : 4 décembre 2026',
     intro: [
       'Cette politique décrit comment Slate traite les données personnelles : l’application Android et iOS et le site web de Slate. Elle est rédigée conformément à l’article 13 du règlement (UE) 2016/679 (« RGPD ») et au décret législatif italien 196/2003 modifié par le décret législatif 101/2018 (le « Code italien de la vie privée »).',
     ],
@@ -15,10 +15,9 @@ export const fr: LegalDocs = {
           'L’application Slate conserve vos données sur votre téléphone. Elle n’a ni compte ni serveur géré par nous : vos blocs, postes, rotations, réglages et rappels restent uniquement sur l’appareil. Nous ne les recevons pas. L’application ne contient ni analyse, ni publicité, ni suivi.',
           [
             '**Calendriers du téléphone** (Android et iOS). Si vous autorisez l’accès au calendrier, l’application affiche les événements des calendriers du téléphone et, si vous le choisissez, copie vos blocs et postes dans un calendrier. Tout cela se passe sur l’appareil ; nous n’envoyons rien.',
-            '**Google Agenda** (facultatif, Android ; pas encore disponible sur iOS). Si vous vous connectez avec Google et activez la synchronisation, l’application se connecte directement depuis votre téléphone au service Google Agenda, avec les autorisations que vous approuvez : lire et écrire des événements et lister vos agendas. Les blocs sont copiés dans un agenda nommé « Slate » sur votre compte Google, et vos événements Google s’affichent à côté. Le jeton d’accès Google est conservé sur l’appareil et n’est envoyé à aucun serveur géré par nous. L’utilisation et le transfert, vers toute autre application, des informations reçues des API Google par Slate respectent la Google API Services User Data Policy, y compris ses exigences de « Limited Use ». Vous pouvez révoquer l’accès à tout moment depuis votre compte Google ou en désactivant la synchronisation dans l’application.',
             '**Rappels et notifications**. Les rappels avant les événements et les postes sont programmés et affichés par votre téléphone. Ils n’utilisent aucun serveur. Vous pouvez les modifier ou les désactiver dans Réglages › Notifications.',
             '**Vérification des mises à jour** (Android). Environ toutes les six heures, l’application demande à GitHub (api.github.com) si une version plus récente de Slate existe. Lorsque vous choisissez d’installer une mise à jour, l’APK est téléchargé depuis GitHub et sa somme SHA-256 est vérifiée avant l’installation. GitHub reçoit les données techniques qu’une telle requête transporte, comme votre adresse IP, selon sa propre politique de confidentialité.',
-            '**Ko-fi**. Le lien de soutien ouvre ko-fi.com dans votre navigateur. L’application n’envoie rien à Ko-fi. La politique de confidentialité de Ko-fi s’applique à tout don que vous y faites.',
+            'Slate peut afficher de temps en temps une notification, que vous pouvez désactiver dans Réglages › Notifications, vous invitant à soutenir l’application sur Ko-fi. La notification est créée sur votre téléphone et l’application n’envoie rien à Ko-fi. Un appui ouvre ko-fi.com dans votre navigateur. La politique de confidentialité de Ko-fi s’applique à tout don que vous y faites.',
             '**Sauvegardes**. Vous pouvez exporter vos données dans un fichier et les réimporter. Le fichier est enregistré où vous le choisissez et ne nous est jamais envoyé. Toute personne qui possède ce fichier peut le lire : conservez-le en lieu sûr.',
           ],
         ],
@@ -55,7 +54,7 @@ export const fr: LegalDocs = {
             '**Fourniture des rappels** que vous activez : art. 6(1)(b) RGPD, exécution d’un contrat.',
             '**Sécurité et prévention des abus et de la fraude** : art. 6(1)(f) RGPD, intérêt légitime du responsable.',
             '**Activation et désactivation des rappels** : art. 6(1)(a) RGPD, votre consentement, que vous pouvez retirer à tout moment.',
-            '**Calendrier du téléphone, Google Agenda et notifications dans l’application** : art. 6(1)(a) RGPD, votre consentement, donné lorsque vous accordez l’autorisation ou activez la fonction. Vous pouvez le retirer à tout moment dans l’application ou dans les réglages de votre téléphone.',
+            '**Calendrier du téléphone et notifications dans l’application** : art. 6(1)(a) RGPD, votre consentement, donné lorsque vous accordez l’autorisation ou activez la fonction. Vous pouvez le retirer à tout moment dans l’application ou dans les réglages de votre téléphone.',
             '**Vérification des mises à jour et avis de nouvelle version** (Android) : art. 6(1)(f) RGPD, intérêt légitime à vous faire installer la version actuelle. Vous pouvez désactiver l’avis dans Réglages › Notifications.',
           ],
           'Nous ne pratiquons ni prospection directe, ni profilage, ni publicité fondés sur vos données.',
@@ -68,7 +67,7 @@ export const fr: LegalDocs = {
           [
             '**Supabase Inc.** : conserve les données de rappel et exécute les fonctions qui envoient les notifications. Les données sont stockées sur des serveurs situés en Irlande (UE).',
             '**Vercel Inc.** : hébergement du site web. Société basée aux États-Unis.',
-            '**Services push des navigateurs** (par exemple Google, Mozilla ou Apple) : ils acheminent chaque rappel vers votre navigateur ; nous ne les contrôlons pas. Google reçoit aussi les requêtes que vous faites si vous connectez Google Agenda dans l’application. Société établie aux États-Unis.',
+            '**Services push des navigateurs** (par exemple Google, Mozilla ou Apple) : ils acheminent chaque rappel vers votre navigateur ; nous ne les contrôlons pas. Société établie aux États-Unis.',
             '**GitHub, Inc.** : héberge les versions de Slate et répond aux vérifications de mise à jour de l’application. Société basée aux États-Unis.',
           ],
           'Ko-fi est un site tiers. L’application ne l’ouvre que lorsque vous touchez le lien.',
@@ -84,7 +83,7 @@ export const fr: LegalDocs = {
         title: '6. Durée de conservation',
         blocks: [
           'Les données de rappel sont conservées ainsi. Les éléments sont supprimés une fois leur heure de début passée (au plus tard un jour après) et remplacés à chaque synchronisation de votre navigateur. La clé de l’appareil et l’abonnement push sont conservés jusqu’à ce que vous désactiviez les rappels dans les réglages, ce qui les supprime immédiatement. Les journaux techniques sont conservés 12 mois au maximum.',
-          'Les données de l’application restent sur votre appareil jusqu’à ce que vous les effaciez (Réglages › Sauvegarde › effacer toutes les données) ou que vous désinstalliez l’application. Les événements copiés dans vos agendas Google ou du téléphone y restent jusqu’à ce que vous les supprimiez dans ces services.',
+          'Les données de l’application restent sur votre appareil jusqu’à ce que vous les effaciez (Réglages › Sauvegarde › effacer toutes les données) ou que vous désinstalliez l’application. Les événements copiés dans votre agenda du téléphone y restent jusqu’à ce que vous les supprimiez dans ces services.',
         ],
       },
       {
@@ -133,7 +132,7 @@ export const fr: LegalDocs = {
 
   terms: {
     description: 'Conditions d’utilisation de l’application et du site Slate.',
-    updated: 'Dernière mise à jour : 28 novembre 2026',
+    updated: 'Dernière mise à jour : 4 décembre 2026',
     intro: [
       'Les présentes Conditions d’utilisation (« Conditions ») régissent l’utilisation de Slate (le « Service »), l’application Android et iOS et le site web, fournis par **Matteo Genesio** (« le Titulaire », « nous »). En utilisant le Service, vous acceptez intégralement les présentes Conditions.',
     ],
@@ -171,7 +170,7 @@ export const fr: LegalDocs = {
       {
         title: '5. Autorisations et services tiers',
         blocks: [
-          'Si vous autorisez l’accès au calendrier, ou si vous vous connectez avec Google pour synchroniser Google Agenda, vous êtes responsable des autorisations accordées. Google, GitHub et Ko-fi sont des services tiers avec leurs propres conditions et politiques de confidentialité ; l’application ne s’y connecte que dans les conditions décrites dans la [Politique de confidentialité](/privacy).',
+          'Si vous autorisez l’accès au calendrier, vous êtes responsable des autorisations accordées. GitHub et Ko-fi sont des services tiers avec leurs propres conditions et politiques de confidentialité ; l’application ne s’y connecte que dans les conditions décrites dans la [Politique de confidentialité](/privacy).',
           'Les mises à jour sont facultatives. L’application peut vous signaler qu’une nouvelle version est disponible, mais c’est vous qui décidez si et quand l’installer.',
         ],
       },

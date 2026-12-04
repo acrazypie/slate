@@ -4,7 +4,7 @@ export const en: LegalDocs = {
   privacy: {
     description:
       'How Slate processes the personal data of its users, under Regulation (EU) 2016/679 (GDPR).',
-    updated: 'Last updated: 28 November 2026',
+    updated: 'Last updated: 4 December 2026',
     intro: [
       'This policy describes how personal data is handled by Slate: the Android and iOS app and the Slate website. It is written in accordance with Article 13 of Regulation (EU) 2016/679 (“GDPR”) and Italian Legislative Decree 196/2003 as amended by Legislative Decree 101/2018 (the “Italian Privacy Code”).',
     ],
@@ -15,10 +15,9 @@ export const en: LegalDocs = {
           'The Slate app keeps your data on your phone. It has no account and no server run by us: your blocks, shifts, rotations, settings and reminders are stored only on the device. We do not receive them. The app contains no analytics, advertising or tracking.',
           [
             '**Phone calendars** (Android and iOS). If you allow calendar access, the app shows events from the calendars on your phone and, if you choose, copies your blocks and shifts into a calendar. This happens on the device; nothing is sent to us.',
-            '**Google Calendar** (optional, Android; not yet offered on iOS). If you sign in with Google and turn on sync, the app connects directly from your phone to Google’s Calendar service, with the permissions you approve: reading and writing events, and listing your calendars. Blocks are copied into a calendar named “Slate” in your Google account, and your Google events are shown next to them. The Google access token is kept on your device and is not sent to any server of ours. Slate’s use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including its Limited Use requirements. You can revoke access at any time in your Google account or by turning off sync in the app.',
             '**Reminders and notifications**. Reminders before events and shifts are scheduled and shown by your phone. They do not use any server. You can change or turn them off in Settings › Notifications.',
             '**Update check** (Android). About every six hours the app asks GitHub (api.github.com) whether a newer release of Slate exists. When you choose to install an update, the APK is downloaded from GitHub and its SHA-256 checksum is verified before installation. GitHub receives the technical data that any such request carries, such as your IP address, under its own privacy statement.',
-            '**Ko-fi**. The support link opens ko-fi.com in your browser. The app sends nothing to Ko-fi. Ko-fi’s privacy policy applies to any donation you make there.',
+            'Slate may show an occasional reminder, which you can turn off in Settings › Notifications, asking you to support the app on Ko-fi. The reminder is created on your phone and the app sends nothing to Ko-fi. Tapping it opens ko-fi.com in your browser. Ko-fi’s privacy policy applies to any donation you make there.',
             '**Backups**. You can export your data to a file and import it again. The file is saved where you choose and is never sent to us. Anyone who has the file can read it, so keep it safe.',
           ],
         ],
@@ -55,7 +54,7 @@ export const en: LegalDocs = {
             '**Providing reminders** you turn on: Art. 6(1)(b) GDPR, performance of a contract.',
             '**Security and the prevention of abuse and fraud**: Art. 6(1)(f) GDPR, legitimate interest of the controller.',
             '**Turning reminders on and off**: Art. 6(1)(a) GDPR, your consent, which you can withdraw at any time.',
-            '**Phone calendar, Google Calendar and notification features in the app**: Art. 6(1)(a) GDPR, your consent, given when you grant the permission or turn the feature on. You can withdraw it at any time in the app or in your phone’s settings.',
+            '**Phone calendar and notification features in the app**: Art. 6(1)(a) GDPR, your consent, given when you grant the permission or turn the feature on. You can withdraw it at any time in the app or in your phone’s settings.',
             '**Update checks and the new-version notice** (Android): Art. 6(1)(f) GDPR, the legitimate interest in letting you install the current version. You can turn the notice off in Settings › Notifications.',
           ],
           'We do not carry out direct marketing, profiling or advertising based on your data.',
@@ -68,7 +67,7 @@ export const en: LegalDocs = {
           [
             '**Supabase Inc.**: stores the reminder data and runs the functions that send the notifications. Data is stored on servers located in Ireland (EU).',
             '**Vercel Inc.**: hosting of the website. A company based in the United States.',
-            '**Browser push services** (for example Google, Mozilla or Apple) deliver each reminder to your browser; we do not control them. Google also receives the requests you make if you connect Google Calendar in the app. A company based in the United States.',
+            '**Browser push services** (for example Google, Mozilla or Apple) deliver each reminder to your browser; we do not control them. A company based in the United States.',
             '**GitHub, Inc.**: hosts the Slate releases and answers the app’s update checks. A company based in the United States.',
           ],
           'Ko-fi is a third-party site. The app only opens it when you tap the link.',
@@ -84,7 +83,7 @@ export const en: LegalDocs = {
         title: '6. Retention period',
         blocks: [
           'Reminder data is kept as follows. Items are deleted once their start time has passed (at most a day later) and are replaced each time your browser syncs. Your device key and push subscription are kept until you turn reminders off in Settings, which deletes them at once. Technical logs are kept for a maximum of 12 months.',
-          'App data stays on your device until you erase it (Settings › Backup › erase all data) or uninstall the app. Events copied into your Google or phone calendars remain there until you delete them in those services.',
+          'App data stays on your device until you erase it (Settings › Backup › erase all data) or uninstall the app. Events copied into your phone calendar remain there until you delete them in those services.',
         ],
       },
       {
@@ -133,7 +132,7 @@ export const en: LegalDocs = {
 
   terms: {
     description: 'Terms and conditions for using the Slate app and website.',
-    updated: 'Last updated: 28 November 2026',
+    updated: 'Last updated: 4 December 2026',
     intro: [
       'These Terms of Service (“Terms”) govern the use of Slate (the “Service”), the Android and iOS app and the website, provided by **Matteo Genesio** (“the Owner”, “we”). By using the Service you accept these Terms in full.',
     ],
@@ -171,7 +170,7 @@ export const en: LegalDocs = {
       {
         title: '5. Permissions and third-party services',
         blocks: [
-          'If you allow calendar access, or sign in with Google to sync with Google Calendar, you are responsible for the permissions you grant. Google, GitHub and Ko-fi are third-party services with their own terms and privacy policies; the app only connects to them as described in the [Privacy Policy](/privacy).',
+          'If you allow calendar access, you are responsible for the permissions you grant. GitHub and Ko-fi are third-party services with their own terms and privacy policies; the app only connects to them as described in the [Privacy Policy](/privacy).',
           'Updates are optional. The app can tell you that a new version is available, but you choose whether and when to install it.',
         ],
       },

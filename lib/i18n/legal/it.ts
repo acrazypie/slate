@@ -4,7 +4,7 @@ export const it: LegalDocs = {
   privacy: {
     description:
       'Come Slate tratta i dati personali dei suoi utenti, ai sensi del Regolamento (UE) 2016/679 (GDPR).',
-    updated: 'Ultimo aggiornamento: 28 novembre 2026',
+    updated: 'Ultimo aggiornamento: 4 dicembre 2026',
     intro: [
       'Questa informativa descrive come Slate tratta i dati personali: l’app per Android e iOS e il sito web di Slate. È redatta ai sensi dell’articolo 13 del Regolamento (UE) 2016/679 (“GDPR”) e del Codice in materia di protezione dei dati personali, D.Lgs. 196/2003 come modificato dal D.Lgs. 101/2018 (il “Codice Privacy”).',
     ],
@@ -15,10 +15,9 @@ export const it: LegalDocs = {
           'L’app Slate conserva i tuoi dati sul telefono. Non ha un account né un server gestito da noi: blocchi, turni, rotazioni, impostazioni e promemoria restano solo sul dispositivo. Non li riceviamo. L’app non contiene analisi statistiche, pubblicità né tracciamento.',
           [
             '**Calendari del telefono** (Android e iOS). Se consenti l’accesso al calendario, l’app mostra gli eventi dei calendari del telefono e, se lo scegli, copia i tuoi blocchi e turni in un calendario. Tutto avviene sul dispositivo; non inviamo nulla.',
-            '**Google Calendar** (facoltativo, Android; non ancora disponibile su iOS). Se accedi con Google e attivi la sincronizzazione, l’app si collega direttamente dal telefono al servizio Google Calendar, con i permessi che approvi: lettura e scrittura degli eventi ed elenco dei tuoi calendari. I blocchi vengono copiati in un calendario chiamato “Slate” nel tuo account Google, e gli eventi Google vengono mostrati accanto ad essi. Il token di accesso Google è conservato sul dispositivo e non viene inviato a nessun server gestito da noi. L’uso e il trasferimento a qualsiasi altra app delle informazioni ricevute dalle API di Google da parte di Slate rispettano la Google API Services User Data Policy, inclusi i requisiti di “Limited Use”. Puoi revocare l’accesso in qualsiasi momento dal tuo account Google o disattivando la sincronizzazione nell’app.',
             '**Promemoria e notifiche**. I promemoria prima di eventi e turni sono programmati e mostrati dal telefono. Non usano nessun server. Puoi modificarli o disattivarli in Impostazioni › Notifiche.',
             '**Controllo degli aggiornamenti** (Android). Circa ogni sei ore l’app chiede a GitHub (api.github.com) se esiste una versione più recente di Slate. Quando scegli di installare un aggiornamento, l’APK viene scaricato da GitHub e il suo checksum SHA-256 viene verificato prima dell’installazione. GitHub riceve i dati tecnici che una richiesta di questo tipo comporta, come l’indirizzo IP, secondo la propria informativa privacy.',
-            '**Ko-fi**. Il link di sostegno apre ko-fi.com nel browser. L’app non invia nulla a Ko-fi. Per eventuali donazioni si applica l’informativa privacy di Ko-fi.',
+            'Slate può mostrare di tanto in tanto un promemoria, che puoi disattivare in Impostazioni › Notifiche, per invitarti a sostenere l’app su Ko-fi. Il promemoria viene creato sul telefono e l’app non invia nulla a Ko-fi. Toccandolo si apre ko-fi.com nel browser. Per eventuali donazioni si applica l’informativa privacy di Ko-fi.',
             '**Backup**. Puoi esportare i tuoi dati in un file e reimportarlo. Il file viene salvato dove scegli e non ci viene mai inviato. Chi possiede il file può leggerne il contenuto: conservalo con cura.',
           ],
         ],
@@ -55,7 +54,7 @@ export const it: LegalDocs = {
             '**Fornitura dei promemoria** che attivi: art. 6(1)(b) GDPR, esecuzione di un contratto.',
             '**Sicurezza e prevenzione di abusi e frodi**: art. 6(1)(f) GDPR, legittimo interesse del titolare.',
             '**Attivazione e disattivazione dei promemoria**: art. 6(1)(a) GDPR, il tuo consenso, che puoi revocare in qualsiasi momento.',
-            '**Calendario del telefono, Google Calendar e notifiche nell’app**: art. 6(1)(a) GDPR, il tuo consenso, espresso quando concedi il permesso o attivi la funzione. Puoi revocarlo in qualsiasi momento dall’app o dalle impostazioni del telefono.',
+            '**Calendario del telefono e notifiche nell’app**: art. 6(1)(a) GDPR, il tuo consenso, espresso quando concedi il permesso o attivi la funzione. Puoi revocarlo in qualsiasi momento dall’app o dalle impostazioni del telefono.',
             '**Controllo degli aggiornamenti e avviso di nuova versione** (Android): art. 6(1)(f) GDPR, legittimo interesse a farti installare la versione corrente. Puoi disattivare l’avviso in Impostazioni › Notifiche.',
           ],
           'Non svolgiamo attività di marketing diretto, profilazione o pubblicità basate sui tuoi dati.',
@@ -68,7 +67,7 @@ export const it: LegalDocs = {
           [
             '**Supabase Inc.**: conserva i dati dei promemoria ed esegue le funzioni che inviano le notifiche. I dati sono memorizzati su server situati in Irlanda (UE).',
             '**Vercel Inc.**: hosting del sito web. Società con sede negli Stati Uniti.',
-            '**Servizi push dei browser** (ad esempio Google, Mozilla o Apple): consegnano ogni promemoria al browser; non li controlliamo. Google riceve anche le richieste che fai se colleghi Google Calendar nell’app. Società con sede negli Stati Uniti.',
+            '**Servizi push dei browser** (ad esempio Google, Mozilla o Apple): consegnano ogni promemoria al browser; non li controlliamo. Società con sede negli Stati Uniti.',
             '**GitHub, Inc.**: ospita le release di Slate e risponde ai controlli di aggiornamento dell’app. Società con sede negli Stati Uniti.',
           ],
           'Ko-fi è un sito di terze parti. L’app lo apre solo quando tocchi il link.',
@@ -84,7 +83,7 @@ export const it: LegalDocs = {
         title: '6. Periodo di conservazione',
         blocks: [
           'I dati dei promemoria sono conservati così. Gli elementi vengono cancellati quando è passato il loro orario di inizio (al massimo un giorno dopo) e sostituiti a ogni sincronizzazione del browser. La chiave del dispositivo e l’iscrizione push restano finché disattivi i promemoria nelle impostazioni, il che le cancella subito. I registri tecnici sono conservati per un massimo di 12 mesi.',
-          'I dati dell’app restano sul tuo dispositivo finché non li cancelli (Impostazioni › Backup › cancella tutti i dati) o non disinstalli l’app. Gli eventi copiati nei calendari Google o del telefono restano lì finché non li elimini da quei servizi.',
+          'I dati dell’app restano sul tuo dispositivo finché non li cancelli (Impostazioni › Backup › cancella tutti i dati) o non disinstalli l’app. Gli eventi copiati nel calendario del telefono restano lì finché non li elimini da quei servizi.',
         ],
       },
       {
@@ -133,7 +132,7 @@ export const it: LegalDocs = {
 
   terms: {
     description: 'Condizioni per l’uso dell’app e del sito Slate.',
-    updated: 'Ultimo aggiornamento: 28 novembre 2026',
+    updated: 'Ultimo aggiornamento: 4 dicembre 2026',
     intro: [
       'I presenti Termini di servizio (“Termini”) regolano l’uso di Slate (il “Servizio”), l’app per Android e iOS e il sito web, forniti da **Matteo Genesio** (“il Titolare”, “noi”). Usando il Servizio accetti integralmente questi Termini.',
     ],
@@ -171,7 +170,7 @@ export const it: LegalDocs = {
       {
         title: '5. Permessi e servizi di terze parti',
         blocks: [
-          'Se consenti l’accesso al calendario, o accedi con Google per sincronizzare con Google Calendar, sei responsabile dei permessi che concedi. Google, GitHub e Ko-fi sono servizi di terze parti con i propri termini e le proprie informative privacy; l’app si collega a loro solo nei modi descritti nella [Informativa privacy](/privacy).',
+          'Se consenti l’accesso al calendario, sei responsabile dei permessi che concedi. GitHub e Ko-fi sono servizi di terze parti con i propri termini e le proprie informative privacy; l’app si collega a loro solo nei modi descritti nella [Informativa privacy](/privacy).',
           'Gli aggiornamenti sono facoltativi. L’app può segnalarti che è disponibile una nuova versione, ma sei tu a scegliere se e quando installarla.',
         ],
       },
